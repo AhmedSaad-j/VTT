@@ -1,0 +1,6 @@
+@Vtt.Api_HostAddress = http://localhost:5016
+
+GET {{Vtt.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
